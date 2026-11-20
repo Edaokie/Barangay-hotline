@@ -4,6 +4,8 @@ How to set up every device and run the remaining live tests (Day 4 IVR, Day 5 iP
 Day 6 call quality over the hotspot) and the Day 7 demo. Passwords and PINs are **not** in this file:
 read them from `/etc/asterisk/pjsip.conf` and `/etc/asterisk/voicemail.conf` on the VM.
 
+> Only two iPhones? Use the step-by-step [two-iPhone runbook](two-iphone-runbook.md).
+
 ---
 
 ## 1. How the system works
